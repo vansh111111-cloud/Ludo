@@ -1,0 +1,546 @@
+/* =====================================================
+   LUDO X
+   DASHBOARD CSS
+   PART 1
+===================================================== */
+
+
+/* =====================================================
+   DASHBOARD MAIN
+===================================================== */
+
+.dashboard{
+
+    min-height:calc(100vh - 75px);
+
+    padding:40px 30px;
+
+}
+
+
+/* =====================================================
+   DASHBOARD CONTAINER
+===================================================== */
+
+.dashboard-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+
+/* =====================================================
+   DASHBOARD TITLE
+===================================================== */
+
+.dashboard-title{
+
+    margin-bottom:40px;
+
+}
+
+
+.dashboard-title h1{
+
+    font-size:42px;
+
+    font-weight:800;
+
+    letter-spacing:-1px;
+
+    color:var(--white);
+
+    margin-bottom:12px;
+
+}
+
+
+.dashboard-title h1::first-letter{
+
+    color:var(--primary);
+
+}
+
+
+.dashboard-title p{
+
+    max-width:600px;
+
+    color:var(--text-light);
+
+    font-size:16px;
+
+    line-height:1.6;
+
+}
+
+
+/* =====================================================
+   GAME SECTION
+===================================================== */
+
+.game-section{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+/* =====================================================
+   LUDO GAME CARD
+===================================================== */
+
+.game-card{
+
+    width:100%;
+
+    max-width:420px;
+
+    background:
+
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,.08),
+        rgba(255,255,255,.03)
+    );
+
+    border:1px solid var(--border);
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    transition:.35s ease;
+
+    backdrop-filter:blur(15px);
+
+}
+
+
+.game-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(229,57,53,.5);
+
+}
+
+
+/* =====================================================
+   GAME IMAGE
+===================================================== */
+
+.game-image{
+
+    height:220px;
+
+    overflow:hidden;
+
+}
+
+
+.game-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.4s ease;
+
+}
+
+
+.game-card:hover .game-image img{
+
+    transform:scale(1.08);
+
+}
+
+
+/* =====================================================
+   GAME CONTENT
+===================================================== */
+
+.game-content{
+
+    padding:25px;
+
+}
+
+
+.game-content h2{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+    color:var(--white);
+
+}
+
+
+.game-content p{
+
+    color:var(--text-light);
+
+    line-height:1.6;
+
+    margin-bottom:25px;
+
+}
+
+
+/* =====================================================
+   PLAY BUTTON
+===================================================== */
+
+.play-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    border-radius:14px;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    transition:.3s ease;
+
+}
+
+
+.play-btn:hover{
+
+    background:var(--primary-hover);
+
+    box-shadow:
+
+    0 12px 30px rgba(229,57,53,.35);
+
+    transform:translateY(-3px);
+
+}
+/* =====================================================
+   DASHBOARD WIDGET GRID
+===================================================== */
+
+.dashboard-widgets{
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:22px;
+
+    margin-top:40px;
+
+}
+
+
+/* =====================================================
+   COMMON WIDGET CARD
+===================================================== */
+
+.widget-card{
+
+    background:
+
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,.06),
+        rgba(255,255,255,.02)
+    );
+
+    border:1px solid var(--border);
+
+    border-radius:20px;
+
+    padding:22px;
+
+    backdrop-filter:blur(15px);
+
+    transition:.3s ease;
+
+}
+
+
+.widget-card:hover{
+
+    transform:translateY(-5px);
+
+    border-color:rgba(229,57,53,.35);
+
+}
+
+
+/* =====================================================
+   WIDGET HEADER
+===================================================== */
+
+.widget-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    margin-bottom:20px;
+
+}
+
+
+.widget-header h3{
+
+    font-size:18px;
+
+    color:var(--white);
+
+}
+
+
+.widget-header i{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:12px;
+
+    background:rgba(229,57,53,.15);
+
+    color:var(--primary);
+
+}
+
+
+/* =====================================================
+   PLAYER STATS
+===================================================== */
+
+.stats-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+}
+
+
+.stat-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    color:var(--text-light);
+
+}
+
+
+.stat-value{
+
+    color:var(--white);
+
+    font-weight:700;
+
+}
+
+
+/* =====================================================
+   ONLINE FRIENDS
+===================================================== */
+
+.friend-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+}
+
+
+.friend-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+
+.friend-avatar{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+
+.friend-info{
+
+    flex:1;
+
+}
+
+
+.friend-name{
+
+    color:var(--white);
+
+    font-weight:600;
+
+}
+
+
+.online-status{
+
+    font-size:12px;
+
+    color:var(--success);
+
+}
+
+
+/* =====================================================
+   NOTIFICATION PREVIEW
+===================================================== */
+
+.notification-item{
+
+    padding:12px;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.03);
+
+    margin-bottom:10px;
+
+    color:var(--text-light);
+
+    font-size:14px;
+
+}
+
+
+.notification-item strong{
+
+    color:var(--white);
+
+}
+
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.empty-state{
+
+    text-align:center;
+
+    padding:20px;
+
+    color:var(--text-light);
+
+}
+
+
+.empty-state i{
+
+    font-size:35px;
+
+    margin-bottom:12px;
+
+    color:var(--primary);
+
+}
+
+
+/* =====================================================
+   RESPONSIVE TABLET
+===================================================== */
+
+@media(max-width:992px){
+
+    .dashboard-widgets{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE MOBILE
+===================================================== */
+
+@media(max-width:650px){
+
+    .dashboard{
+
+        padding:25px 16px;
+
+    }
+
+
+    .dashboard-title h1{
+
+        font-size:30px;
+
+    }
+
+
+    .dashboard-widgets{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .game-card{
+
+        max-width:100%;
+
+    }
+
+}

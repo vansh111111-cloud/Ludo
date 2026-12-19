@@ -1,0 +1,186 @@
+<!-- ===========================================
+     HEADER START
+=========================================== -->
+
+<header class="main-header">
+
+    <!-- Left Section -->
+    <div class="header-left">
+
+        <!-- Logo -->
+        <a href="/" class="logo">
+            <span class="logo-ludo">LUDO</span>
+            <span class="logo-x">X</span>
+        </a>
+
+    </div>
+
+
+    <!-- Center Navigation -->
+    <nav class="header-nav">
+
+        <a href="/dashboard" class="nav-link active">
+            <i class="fa-solid fa-house"></i>
+            <span>Dashboard</span>
+        </a>
+
+        <a href="/notifications" class="nav-link">
+            <i class="fa-solid fa-bell"></i>
+            <span>Notifications</span>
+        </a>
+
+    </nav>
+
+
+    <!-- Right Section -->
+    <div class="header-right">
+
+        <!-- Notification Icon -->
+        <button class="header-icon-btn notification-btn">
+
+            <i class="fa-solid fa-bell"></i>
+
+            <span class="notification-count">
+                0
+            </span>
+
+        </button>
+
+
+        <!-- User Section -->
+        <% if (typeof user !== "undefined" && user) { %>
+
+            <button class="profile-btn">
+
+                <img
+                    src="<%= user.profileImage || '/images/default-user.png' %>"
+                    alt="Profile"
+                    class="profile-avatar">
+
+            </button>
+
+        <% } else { %>
+
+            <a href="/login" class="login-btn">
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>
+                    Login
+                </span>
+
+            </a>
+
+        <% } %>
+
+
+        <!-- Hamburger -->
+        <button class="menu-toggle">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- ===============================
+     SIDE MENU
+================================ -->
+
+<aside class="side-menu">
+
+    <div class="side-menu-header">
+
+        <h3>Menu</h3>
+
+        <button class="close-menu">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <nav class="side-menu-links">
+
+        <a href="/dashboard">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+        </a>
+
+        <a href="/notifications">
+            <i class="fa-solid fa-bell"></i>
+            Notifications
+        </a>
+
+        <a href="/settings">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+        </a>
+
+        <a href="/friends">
+            <i class="fa-solid fa-user-group"></i>
+            Friends
+        </a>
+
+        <a href="/leaderboard">
+            <i class="fa-solid fa-trophy"></i>
+            Leaderboard
+        </a>
+
+        <a href="/help">
+            <i class="fa-solid fa-circle-question"></i>
+            Help Center
+        </a>
+
+        <a href="/privacy-policy">
+            <i class="fa-solid fa-shield-halved"></i>
+            Privacy Policy
+        </a>
+
+        <a href="/terms">
+            <i class="fa-solid fa-file-contract"></i>
+            Terms & Conditions
+        </a>
+
+        <% if (typeof user !== "undefined" && user) { %>
+
+            <a href="/logout" class="logout-link">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </a>
+
+        <% } else { %>
+
+            <a href="/login" class="login-link">
+
+                <i class="fa-solid fa-right-to-bracket"></i>
+
+                Login / Signup
+
+            </a>
+
+        <% } %>
+
+    </nav>
+
+</aside>
+
+
+
+<!-- Background Overlay -->
+<div class="menu-overlay"></div>
+
+<!-- ===========================================
+     HEADER END
+=========================================== -->

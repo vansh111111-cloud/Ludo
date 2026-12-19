@@ -1,0 +1,98 @@
+x<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width,initial-scale=1.0"
+    >
+
+    <title><%= title %></title>
+
+    <link
+        rel="stylesheet"
+        href="/css/game.css"
+    >
+
+</head>
+
+<body>
+
+<div class="game-page">
+
+    <!-- Left Panel -->
+    6
+
+    <!-- Center -->
+
+    <main class="game-center">
+
+        <div id="boardContainer">
+
+            <%- include("partials/ludo-board") %>
+
+        </div>
+
+    </main>
+
+
+    <!-- Right Panel -->
+
+    
+
+</div>
+
+
+<div class="bottom-bar">
+
+    <!-- Left Player -->
+    <div class="player-info left">
+
+        <div class="player-color red"></div>
+
+        <div class="player-details">
+            <span class="player-label">YOU</span>
+            <span id="playerOneName">Player 1</span>
+        </div>
+
+    </div>
+
+    <!-- Dice -->
+    <div class="dice-panel">
+
+        <button
+            id="diceButton"
+            class="dice-button"
+        >
+            🎲
+        </button>
+
+        <div id="diceValue" class="dice-value">
+            Roll
+        </div>
+
+    </div>
+
+    <!-- Right Player -->
+    <div class="player-info right">
+
+        <div class="player-details">
+            <span class="player-label">COM</span>
+            <span id="playerTwoName">Computer</span>
+        </div>
+
+        <div class="player-color green"></div>
+
+    </div>
+
+</div>
+<script type="module" src="/js/game/home.js"></script>
+<script>
+console.log("GAME EJS SCRIPT AREA LOADED");
+</script>
+</body>
+
+</html>

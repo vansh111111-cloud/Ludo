@@ -1,0 +1,342 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter",Arial,sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    background:
+    radial-gradient(circle at top,#3b0000,#080808 50%);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    color:white;
+
+}
+
+
+
+/* ===============================
+   CONTAINER
+================================ */
+
+
+.otp-container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+
+/* ===============================
+   CARD
+================================ */
+
+
+.otp-card{
+
+    width:100%;
+
+    max-width:420px;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.5);
+
+    text-align:center;
+
+}
+
+
+
+/* ===============================
+   LOGO
+================================ */
+
+
+.logo{
+
+    font-size:32px;
+
+    font-weight:900;
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+
+}
+
+
+.logo span{
+
+    color:white;
+
+}
+
+
+.logo strong{
+
+    color:#ff3030;
+
+}
+
+
+
+/* ===============================
+   TEXT
+================================ */
+
+
+h1{
+
+    font-size:28px;
+
+    margin-bottom:12px;
+
+}
+
+
+.subtitle{
+
+    color:#aaa;
+
+    font-size:14px;
+
+    line-height:1.6;
+
+    margin-bottom:30px;
+
+}
+
+
+.subtitle b{
+
+    color:#ff3030;
+
+}
+
+
+
+/* ===============================
+   OTP INPUT
+================================ */
+
+
+.otp-inputs input{
+
+    width:100%;
+
+    padding:18px;
+
+    text-align:center;
+
+    font-size:30px;
+
+    letter-spacing:12px;
+
+    color:white;
+
+    background:rgba(0,0,0,.4);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:14px;
+
+    outline:none;
+
+}
+
+
+
+.otp-inputs input:focus{
+
+    border-color:#ff3030;
+
+    box-shadow:
+    0 0 15px rgba(255,48,48,.4);
+
+}
+
+
+
+/* ===============================
+   BUTTONS
+================================ */
+
+
+.verify-btn{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:
+    linear-gradient(135deg,#ff3030,#b30000);
+
+    transition:.3s;
+
+}
+
+
+.verify-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+
+/* ===============================
+   TIMER
+================================ */
+
+
+.timer{
+
+    margin:25px 0;
+
+    color:#aaa;
+
+    font-size:14px;
+
+}
+
+
+#countdown{
+
+    color:#ff3030;
+
+    font-weight:bold;
+
+}
+
+
+
+/* ===============================
+   RESEND
+================================ */
+
+
+.resend-btn{
+
+    background:none;
+
+    border:none;
+
+    color:#ff3030;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+}
+
+
+.resend-btn:disabled{
+
+    color:#666;
+
+    cursor:not-allowed;
+
+}
+
+
+
+/* ===============================
+   BACK LINK
+================================ */
+
+
+.back-login{
+
+    margin-top:25px;
+
+    color:#aaa;
+
+    font-size:14px;
+
+}
+
+
+.back-login a{
+
+    color:#ff3030;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+/* ===============================
+   MOBILE
+================================ */
+
+
+@media(max-width:480px){
+
+
+    .otp-card{
+
+        padding:25px 20px;
+
+    }
+
+
+    h1{
+
+        font-size:24px;
+
+    }
+
+
+    .otp-inputs input{
+
+        font-size:25px;
+
+        letter-spacing:8px;
+
+    }
+
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title><%= title %> | LUDO X</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="/css/dashboard.css">
+
+    <!-- Header CSS -->
+    <link rel="stylesheet" href="/css/header.css">
+
+    <link rel="stylesheet" href="/css/play-popup.css">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <%- include("partials/header") %>
+
+    
+
+    <!-- ==========================
+         DASHBOARD
+    =========================== -->
+
+    <main class="dashboard">
+
+        <section class="dashboard-container">
+
+            <!-- Welcome -->
+
+            <div class="dashboard-title">
+
+                <h1>
+                    Welcome to LUDO X
+                </h1>
+
+                <p>
+
+                    Challenge friends, create rooms and enjoy real-time multiplayer games.
+
+                </p>
+
+            </div>
+
+            <!-- Play Card -->
+
+            <section class="game-section">
+
+                <div class="game-card">
+
+                    <div class="game-image">
+
+                        <img
+                            src="/images/ludo-cover.png"
+                            alt="Ludo">
+
+                    </div>
+
+                    <div class="game-content">
+
+                        <h2>
+
+                            Play Ludo
+
+                        </h2>
+
+                        <p>
+
+                            Create a private room or join your friends instantly.
+
+                        </p>
+
+                        <button
+    id="playNowBtn"
+    class="play-btn"
+    onclick="window.openPlayPopup()">
+    Play Game
+</button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <%- include("partials/footer") %>
+
+    
+
+    <!-- Main JS -->
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script>
+window.currentUser = {
+    id: "<%= user._id %>",
+    username: "<%= user.username %>",
+    wallet: <%= user.walletBalance %>
+};
+
+window.socket = io({
+    auth: {
+        userId: window.currentUser.id
+    }
+});
+window.socket.on("connect", () => {
+    console.log(
+        "MAIN SOCKET CONNECTED:",
+        window.socket.id
+    );
+});
+</script>
+    <script src="/js/dashboard.js"></script>
+    <script src="/js/header.js"></script>
+
+    <%- include("partials/play-popup") %>
+
+    <%- include("partials/computer-popup") %>
+<%- include("partials/searching-popup") %>
+    
+<!-- Popup JS -->
+<script src="/js/play-popup.js"></script>
+<script src="/js/search-popup.js"></script>    
+
+</body>
+
+</html>
+

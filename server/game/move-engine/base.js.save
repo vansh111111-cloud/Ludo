@@ -1,0 +1,42 @@
+/**
+ * ============================================================================
+ * Base Exit
+ * ============================================================================
+ */
+const {
+
+    TOKEN_STATE
+
+} = require("../constants");
+token.state = TOKEN_STATE.MAIN;
+function leaveBase(player, token, dice, result) {
+
+    if (token.state !== "base") {
+
+        return false;
+
+    }
+
+    if (dice !== 6) {
+
+        return false;
+
+    }
+
+    token.state = "main";
+
+    token.pathIndex = player.startIndex;
+
+    result.moved = true;
+
+    result.extraTurn = true;
+
+    return true;
+
+}
+
+module.exports = {
+
+    leaveBase
+
+};

@@ -1,0 +1,77 @@
+/* =====================================================
+   LUDO X
+   FOOTER CSS
+===================================================== */
+
+
+.main-footer{
+
+    margin-top:60px;
+
+    padding:25px 30px;
+
+    border-top:1px solid var(--border);
+
+    background:var(--surface);
+
+}
+
+
+.footer-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+
+.footer-logo{
+
+    font-size:24px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+    color:var(--white);
+
+}
+
+
+.footer-logo strong{
+
+    color:var(--primary);
+
+}
+
+
+.footer-text{
+
+    color:var(--text-light);
+
+    font-size:14px;
+
+}
+
+
+
+@media(max-width:650px){
+
+    .footer-container{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        text-align:center;
+
+    }
+
+}

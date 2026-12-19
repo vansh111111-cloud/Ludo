@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account - LUDO X</title>
+
+    <link rel="stylesheet" href="/css/signup.css">
+
+    <!-- Google reCAPTCHA -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+</head>
+
+
+<body>
+
+
+<div class="signup-container">
+
+
+    <div class="signup-card">
+
+
+        <!-- Logo -->
+
+        <div class="logo">
+
+            <span>LUDO</span>
+            <strong>X</strong>
+
+        </div>
+
+
+
+        <h1>
+            Create Account
+        </h1>
+
+
+        <p class="subtitle">
+            Join LUDO X and play with players worldwide
+        </p>
+
+
+
+        <form action="/auth/signup" method="POST">
+
+
+
+            <!-- Username -->
+
+            <div class="input-group">
+
+                <label>
+                    Username
+                </label>
+
+                <input 
+                    type="text"
+                    name="username"
+                    placeholder="Enter username"
+                    required
+                    autocomplete="username"
+                >
+
+            </div>
+
+
+
+            <!-- Email -->
+
+            <div class="input-group">
+
+                <label>
+                    Email
+                </label>
+
+                <input 
+                    type="email"
+                    name="email"
+                    placeholder="Enter email address"
+                    required
+                    autocomplete="email"
+                >
+
+            </div>
+
+
+
+
+            <!-- Password -->
+
+            <div class="input-group">
+
+                <label>
+                    Password
+                </label>
+
+                <input 
+                    type="password"
+                    name="password"
+                    placeholder="Create password"
+                    required
+                    autocomplete="new-password"
+                >
+
+            </div>
+
+
+
+
+            <!-- Confirm Password -->
+
+            <div class="input-group">
+
+                <label>
+                    Confirm Password
+                </label>
+
+                <input 
+                    type="password"
+                    name="confirmPassword"
+                    placeholder="Confirm password"
+                    required
+                    autocomplete="new-password"
+                >
+
+            </div>
+
+
+
+
+            <!-- Terms -->
+
+            <div class="terms">
+
+                <input 
+                    type="checkbox"
+                    name="terms"
+                    required
+                >
+
+                <span>
+                    I agree to the Terms & Privacy Policy
+                </span>
+
+            </div>
+
+
+
+
+            <!-- Captcha -->
+
+            <div 
+                class="g-recaptcha"
+                data-sitekey="<%= process.env.RECAPTCHA_SITE_KEY %>"
+            ></div>
+
+
+
+
+            <!-- Submit -->
+
+            <button 
+                type="submit"
+                class="create-btn"
+            >
+
+                Create Account
+
+            </button>
+
+
+
+        </form>
+
+
+
+
+        <!-- Divider -->
+
+        <div class="divider">
+
+            <span>
+                OR
+            </span>
+
+        </div>
+
+
+
+
+        <!-- Google Login -->
+
+        <a 
+            href="/auth/google"
+            class="google-btn"
+        >
+
+            <img 
+                src="/images/google.png"
+                alt="Google"
+            >
+
+            Continue with Google
+
+        </a>
+
+
+
+
+        <!-- Login -->
+
+        <p class="login-link">
+
+            Already have an account?
+
+            <a href="/login">
+                Login
+            </a>
+
+        </p>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+</body>
+
+</html>

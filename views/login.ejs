@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - LUDO X</title>
+
+    <link rel="stylesheet" href="/css/login.css">
+
+    <!-- Google reCAPTCHA -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+</head>
+
+
+<body>
+
+
+<div class="login-container">
+
+
+    <div class="login-card">
+
+
+
+        <div class="logo">
+
+            <span>LUDO</span>
+            <strong>X</strong>
+
+        </div>
+
+
+
+
+        <h1>
+            Welcome Back
+        </h1>
+
+
+        <p class="subtitle">
+
+            Login to continue playing LUDO X
+
+        </p>
+
+
+
+<% if (typeof error !== "undefined" && error) { %>
+
+<div class="error-box">
+    <%= error %>
+</div>
+
+<% } %>
+        <form action="/login" method="POST">
+
+
+
+            <!-- Email -->
+
+            <div class="input-group">
+
+
+                <label>
+                    Email
+                </label>
+
+
+                <input
+
+                    type="email"
+
+                    name="email"
+
+                    placeholder="Enter your email"
+
+                    required
+
+                    autocomplete="email"
+
+                >
+
+
+            </div>
+
+
+
+
+
+            <!-- Password -->
+
+
+            <div class="input-group">
+
+
+                <label>
+                    Password
+                </label>
+
+
+                <input
+
+                    type="password"
+
+                    name="password"
+
+                    placeholder="Enter your password"
+
+                    required
+
+                    autocomplete="current-password"
+
+                >
+
+
+            </div>
+
+
+
+
+
+            <!-- Remember -->
+
+            <div class="options">
+
+
+                <label>
+
+                    <input
+
+                        type="checkbox"
+
+                        name="remember"
+
+                    >
+
+                    Remember me
+
+                </label>
+
+
+
+                <a href="/forgot-password">
+
+                    Forgot password?
+
+                </a>
+
+
+            </div>
+
+
+
+
+
+            <!-- Captcha -->
+
+
+            <div
+
+                class="g-recaptcha"
+
+                data-sitekey="6LcCv08tAAAAADNVDahB7tV9WJqpAIrNYqDLKc-7"
+
+            ></div>
+
+
+
+
+
+            <button
+
+                type="submit"
+
+                class="login-btn"
+
+            >
+
+                Login
+
+            </button>
+
+
+
+        </form>
+
+
+
+
+
+
+        <div class="divider">
+
+            <span>
+                OR
+            </span>
+
+        </div>
+
+
+
+
+
+
+        <!-- Google Login -->
+
+
+        <a
+
+            href="/auth/google"
+
+            class="google-btn"
+
+        >
+
+
+            <img
+
+                src="/images/google.png"
+
+                alt="Google"
+
+            >
+
+
+            Continue with Google
+
+
+        </a>
+
+
+
+
+
+
+        <p class="signup-link">
+
+
+            New to LUDO X?
+
+
+            <a href="/signup">
+
+                Create Account
+
+            </a>
+
+
+        </p>
+
+
+
+    </div>
+
+
+</div>
+
+
+</body>
+
+</html>

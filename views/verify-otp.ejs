@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verify OTP - LUDO X</title>
+
+    <link rel="stylesheet" href="/css/verify-otp.css">
+
+</head>
+
+
+<body>
+
+
+<div class="otp-container">
+
+
+    <div class="otp-card">
+
+
+        <div class="logo">
+
+            <span>LUDO</span>
+            <strong>X</strong>
+
+        </div>
+
+
+        <h1>
+            Verify Email
+        </h1>
+
+
+        <p class="subtitle">
+
+            Enter the 6-digit OTP sent to
+
+            <br>
+
+            <b>
+                <%= email %>
+            </b>
+
+        </p>
+
+
+
+
+        <form action="/auth/verify-otp" method="POST">
+
+
+            <input 
+                type="hidden"
+                name="email"
+                value="<%= email %>"
+            >
+
+
+
+            <div class="otp-inputs">
+
+
+                <input 
+                    type="text"
+                    name="otp"
+                    maxlength="6"
+                    minlength="6"
+                    placeholder="000000"
+                    required
+                    autocomplete="one-time-code"
+                >
+
+
+            </div>
+
+
+
+
+            <button 
+                type="submit"
+                class="verify-btn"
+            >
+
+                Verify OTP
+
+            </button>
+
+
+
+        </form>
+
+
+
+
+        <div class="timer">
+
+            OTP expires in:
+
+            <span id="countdown">
+                03:00
+            </span>
+
+        </div>
+
+
+
+
+        <form action="/auth/resend-otp" method="POST">
+
+
+            <input 
+                type="hidden"
+                name="email"
+                value="<%= email %>"
+            >
+
+
+            <button 
+                type="submit"
+                id="resendBtn"
+                class="resend-btn"
+                disabled
+            >
+
+                Resend OTP
+
+            </button>
+
+
+        </form>
+
+
+
+
+        <p class="back-login">
+
+            Wrong email?
+
+            <a href="/signup">
+                Go back
+            </a>
+
+        </p>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<script>
+
+let time = 180;
+
+const countdown =
+document.getElementById("countdown");
+
+
+const resendBtn =
+document.getElementById("resendBtn");
+
+
+
+const timer = setInterval(()=>{
+
+
+    let minutes =
+    Math.floor(time / 60);
+
+
+    let seconds =
+    time % 60;
+
+
+
+    countdown.innerHTML =
+    `${minutes.toString().padStart(2,"0")}:${seconds.toString().padStart(2,"0")}`;
+
+
+
+    time--;
+
+
+
+    if(time < 0){
+
+
+        clearInterval(timer);
+
+
+        countdown.innerHTML =
+        "Expired";
+
+
+        resendBtn.disabled=false;
+
+
+    }
+
+
+
+},1000);
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

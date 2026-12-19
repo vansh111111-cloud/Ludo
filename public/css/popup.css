@@ -1,0 +1,370 @@
+/* ==========================================================
+   PLAY POPUP OVERLAY
+========================================================== */
+
+.popup-overlay{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.75);
+
+    backdrop-filter:blur(8px);
+
+    -webkit-backdrop-filter:blur(8px);
+
+    z-index:9999;
+
+    animation:fadeIn .25s ease;
+
+}
+
+
+/* ==========================================================
+   POPUP CARD
+========================================================== */
+
+.popup-card{
+
+    width:92%;
+
+    max-width:460px;
+
+    background:#171717;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:30px;
+
+    color:#fff;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.5);
+
+    transform:scale(.9);
+
+    animation:popupScale .25s ease forwards;
+
+}
+
+
+/* ==========================================================
+   CLOSE BUTTON
+========================================================== */
+
+.popup-close{
+
+    float:right;
+
+    background:none;
+
+    border:none;
+
+    color:#fff;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+}
+
+
+/* ==========================================================
+   TITLE
+========================================================== */
+
+.popup-card h2{
+
+    margin:0;
+
+    text-align:center;
+
+    font-size:30px;
+
+}
+
+
+.popup-subtitle{
+
+    text-align:center;
+
+    margin:12px 0 30px;
+
+    color:#bdbdbd;
+
+}
+
+
+/* ==========================================================
+   MODE CARD
+========================================================== */
+
+.mode-card{
+
+    display:block;
+
+    margin-bottom:18px;
+
+    cursor:pointer;
+
+}
+
+
+.mode-card input{
+
+    display:none;
+
+}
+
+
+.mode-content{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding:18px;
+
+    background:#232323;
+
+    border:2px solid transparent;
+
+    border-radius:18px;
+
+    transition:.25s;
+
+}
+
+
+.mode-card:hover .mode-content{
+
+    transform:translateY(-2px);
+
+    border-color:#34d399;
+
+}
+
+
+.mode-card input:checked + .mode-content{
+
+    border-color:#34d399;
+
+    background:#1f2d23;
+
+    box-shadow:0 0 20px rgba(52,211,153,.3);
+
+}
+
+
+.mode-icon{
+
+    font-size:34px;
+
+}
+
+
+.mode-content h3{
+
+    margin:0;
+
+    font-size:18px;
+
+}
+
+
+.mode-content p{
+
+    margin-top:5px;
+
+    color:#bdbdbd;
+
+    font-size:14px;
+
+}
+
+
+/* ==========================================================
+   CONTINUE BUTTON
+========================================================== */
+
+.continue-btn{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#22c55e;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+
+.continue-btn:hover{
+
+    transform:translateY(-2px);
+
+    background:#16a34a;
+
+}
+
+
+.continue-btn:disabled{
+
+    background:#555;
+
+    cursor:not-allowed;
+
+    transform:none;
+
+}
+
+
+/* ==========================================================
+   ANIMATIONS
+========================================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+
+@keyframes popupScale{
+
+    from{
+
+        transform:scale(.85);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media(max-width:600px){
+
+    .popup-card{
+
+        padding:22px;
+
+    }
+
+    .popup-card h2{
+
+        font-size:24px;
+
+    }
+
+}
+/* ==========================================================
+   COMPUTER POPUP
+========================================================== */
+
+.color-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:16px;
+
+    margin-top:25px;
+
+}
+
+.color-btn{
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:#252525;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:8px;
+
+    transition:.25s;
+
+}
+
+.color-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.color-btn.selected{
+
+    outline:3px solid #22c55e;
+
+    background:#1f2d23;
+
+}

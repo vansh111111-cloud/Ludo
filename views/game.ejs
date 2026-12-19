@@ -1,0 +1,157 @@
+x<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width,initial-scale=1.0"
+    >
+
+    <title><%= title %></title>
+
+    <link
+        rel="stylesheet"
+        href="/css/game.css"
+    >
+
+</head>
+
+<body>
+
+<div class="game-page">
+
+    <!-- Left Panel -->
+    
+
+    <!-- Center -->
+
+    <main class="game-center">
+
+        <div id="boardContainer">
+
+            <%- include("partials/ludo-board") %>
+
+        </div>
+
+    </main>
+
+
+    <!-- Right Panel -->
+
+    
+
+</div>
+
+
+<div class="bottom-bar">
+
+    <!-- Left Player -->
+    <div class="player-info left">
+
+        <div class="player-color red"></div>
+
+        <div class="player-details">
+            <span class="player-label">YOU</span>
+            <span id="playerOneName">Player 1</span>
+        </div>
+
+    </div>
+<div id="adminDicePanel" class="admin-dice 
+hidden">
+
+    <button data-value="1">1</button>
+    <button data-value="2">2</button>
+    <button data-value="3">3</button>
+    <button data-value="4">4</button>
+    <button data-value="5">5</button>
+    <button data-value="6">6</button>
+
+</div>
+    <!-- Dice -->
+    <div class="dice-panel">
+
+       
+    <button id="diceButton" class="dice-button">
+
+    <div id="diceCube" class="dice-cube">
+
+        <!-- 1 -->
+        <div class="face front face1">
+            <span class="pip center"></span>
+        </div>
+
+        <!-- 2 -->
+        <div class="face back face2">
+            <span class="pip tl"></span>
+            <span class="pip br"></span>
+        </div>
+
+        <!-- 3 -->
+        <div class="face right face3">
+            <span class="pip tl"></span>
+            <span class="pip center"></span>
+            <span class="pip br"></span>
+        </div>
+
+        <!-- 4 -->
+        <div class="face left face4">
+            <span class="pip tl"></span>
+            <span class="pip tr"></span>
+            <span class="pip bl"></span>
+            <span class="pip br"></span>
+        </div>
+
+        <!-- 5 -->
+        <div class="face top face5">
+            <span class="pip tl"></span>
+            <span class="pip tr"></span>
+            <span class="pip center"></span>
+            <span class="pip bl"></span>
+            <span class="pip br"></span>
+        </div>
+
+        <!-- 6 -->
+        <div class="face bottom face6">
+            <span class="pip tl"></span>
+            <span class="pip ml"></span>
+            <span class="pip bl"></span>
+
+            <span class="pip tr"></span>
+            <span class="pip mr"></span>
+            <span class="pip br"></span>
+        </div>
+
+    </div>
+
+</button>
+    </div>
+
+    <!-- Right Player -->
+    <div class="player-info right">
+
+        <div class="player-details">
+            <span class="player-label">COM</span>
+            <span id="playerTwoName">Computer</span>
+        </div>
+
+        <div class="player-color green"></div>
+
+    </div>
+
+</div>
+<script>
+    window.USER_ID = "<%= user._id %>";
+    window.USER_ROLE = "<%= role %>";
+    window.ROOM_ID = "<%= roomId %>";
+</script>
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="/js/game/home.js"></script>
+<script>
+console.log("GAME EJS SCRIPT AREA LOADED");
+</script>
+</body>
+
+</html>

@@ -1,0 +1,317 @@
+
+
+{
+  "boardSize": 15,
+  "cells": [
+
+  { "row": 0, "col": 0,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 1,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 2,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 3,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 4,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 5,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 0, "col": 6,  "type": "path", "color": null,   "pathIndex": 11,   "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 0, "col": 7,  "type": "path", "color": null, "pathIndex": 12, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": true, "center": false },
+
+  { "row": 0, "col": 8,  "type": "path", "color": null,   "pathIndex": 13, "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 0, "col": 9,  "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 10, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 11, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 12, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 13, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 0, "col": 14, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 1, "col": 0,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 1,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 2,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 3,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 4,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 5,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 1, "col": 6,  "type": "path", "color":null,   "pathIndex": 10, "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 1, "col": 7,  "type": "home", "color": "blue", "pathIndex": null, "homeIndex": 0,    "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 1, "col": 8,  "type": "path", "color": "blue",   "pathIndex": 14, "homeIndex": null, "baseColor": null,   "safe": true, "start": true, "homeEntrance": false, "center": false },
+
+  { "row": 1, "col": 9,  "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 10, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 11, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 12, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 13, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 1, "col": 14, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  
+    { "row": 2, "col": 0,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 1,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 2,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 3,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 4,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 5,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  
+    { "row": 2, "col": 6,  "type": "path", "color": null,   "pathIndex": 9, "homeIndex": null, "baseColor": null,   "safe": true, "start": false,  "homeEntrance": false, "center": false },
+  
+    { "row": 2, "col": 7,  "type": "home", "color": "blue", "pathIndex": null, "homeIndex": 1,    "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+  
+    { "row": 2, "col": 8,  "type": "path", "color": null,   "pathIndex": 15, "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+  
+    { "row": 2, "col": 9,  "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 10, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 11, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 12, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 13, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+    { "row": 2, "col": 14, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+    
+
+  { "row": 3, "col": 0,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 1,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 2,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 3,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 4,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 5,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 3, "col": 6,  "type": "path", "color": null,   "pathIndex": 8, "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 3, "col": 7,  "type": "home", "color": "blue", "pathIndex": null, "homeIndex": 2,    "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 3, "col": 8,  "type": "path", "color": null,   "pathIndex": 16, "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 3, "col": 9,  "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 10, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 11, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 12, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 13, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 3, "col": 14, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  
+
+  { "row": 4, "col": 0,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 1,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 2,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 3,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 4,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 5,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 4, "col": 6,  "type": "path", "color": null,   "pathIndex": 7, "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 4, "col": 7,  "type": "home", "color": "blue", "pathIndex": null, "homeIndex": 3,    "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 4, "col": 8,  "type": "path", "color": null,   "pathIndex": 17, "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 4, "col": 9,  "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 10, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 11, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 12, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 13, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 4, "col": 14, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+
+  { "row": 5, "col": 0,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 1,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 2,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 3,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 4,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 5,  "type": "base", "color": "red",  "pathIndex": null, "homeIndex": null, "baseColor": "red",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 5, "col": 6,  "type": "path", "color": null,   "pathIndex": 6, "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 5, "col": 7,  "type": "home", "color": "blue", "pathIndex": null, "homeIndex": 4,    "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 5, "col": 8,  "type": "path", "color": null,   "pathIndex": 18, "homeIndex": null, "baseColor": null,   "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 5, "col": 9,  "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 10, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 11, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 12, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 13, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 5, "col": 14, "type": "base", "color": "blue", "pathIndex": null, "homeIndex": null, "baseColor": "blue", "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+
+
+  { "row": 6, "col": 0,  "type": "path", "color": null, "pathIndex": 0,  "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 1,  "type": "path", "color": "red", "pathIndex": 1,  "homeIndex": null, "baseColor": null, "safe": true,  "start": true,  "homeEntrance": false, "center": false },
+  { "row": 6, "col": 2,  "type": "path", "color": null, "pathIndex": 2,  "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 3,  "type": "path", "color": null, "pathIndex": 3,  "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 4,  "type": "path", "color": null, "pathIndex": 4,  "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 5,  "type": "path", "color": null, "pathIndex": 5,  "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 6, "col": 6,  "type": null, "color": null, "pathIndex": null, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 7,  "type": null, "color": null, "pathIndex": null, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 8,  "type": null, "color": null, "pathIndex": null, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 6, "col": 9,  "type": "path", "color": null, "pathIndex": 19, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 10, "type": "path", "color": null, "pathIndex": 20, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 11, "type": "path", "color": null, "pathIndex": 21, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 12, "type": "path", "color": null, "pathIndex": 22, "homeIndex": null, "baseColor": null, "safe": true,  "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 13, "type": "path", "color": null, "pathIndex": 23, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 6, "col": 14, "type": "path", "color": null, "pathIndex": 24, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+
+  { "row": 7, "col": 0,  "type": "path", "color": null,     "pathIndex": 51, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": true,  "center": false },
+
+  { "row": 7, "col": 1,  "type": "home", "color": "red",    "pathIndex": null, "homeIndex": 0, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 7, "col": 2,  "type": "home", "color": "red",    "pathIndex": null, "homeIndex": 1, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 7, "col": 3,  "type": "home", "color": "red",    "pathIndex": null, "homeIndex": 2, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 7, "col": 4,  "type": "home", "color": "red",    "pathIndex": null, "homeIndex": 3, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 7, "col": 5,  "type": "home", "color": "red",    "pathIndex": null, "homeIndex": 4, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 7, "col": 6,  "type": null,   "color": null,     "pathIndex": null, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 7, "col": 7,  "type": "center", "color": null,   "pathIndex": null, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": true },
+
+  { "row": 7, "col": 8,  "type": null, "color": null, "pathIndex": null, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 7, "col": 9,  "type": "home", "color": "yellow", "pathIndex": null, "homeIndex": 4, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 7, "col": 10, "type": "home", "color": "yellow", "pathIndex": null, "homeIndex": 3, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 7, "col": 11, "type": "home", "color": "yellow", "pathIndex": null, "homeIndex": 2, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 7, "col": 12, "type": "home", "color": "yellow", "pathIndex": null, "homeIndex": 1, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 7, "col": 13, "type": "home",   "color": "yellow",     "pathIndex": null, "homeIndex": 0, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 7, "col": 14, "type": "path", "color": null, "pathIndex": 25, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": true, "center": false },
+
+
+  { "row": 8, "col": 0,  "type": "path", "color": null,     "pathIndex": 50, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 1,  "type": "path", "color": null,     "pathIndex": 49, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 2,  "type": "path", "color": null,     "pathIndex": 48, "homeIndex": null, "baseColor": null, "safe": true, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 3,  "type": "path", "color": null,     "pathIndex": 47, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 4,  "type": "path", "color": null,     "pathIndex": 46, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 5,  "type": "path", "color": null,     "pathIndex": 45, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 8, "col": 6,  "type": null,   "color": null,     "pathIndex": null, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 7,  "type": null,   "color": null,     "pathIndex": null, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 8,  "type": null,   "color": null,     "pathIndex": null, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 8, "col": 9,  "type": "path", "color": null,     "pathIndex": 31, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 10, "type": "path", "color": null,     "pathIndex": 30, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 11, "type": "path", "color": null,     "pathIndex": 29, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 12, "type": "path", "color": null,     "pathIndex": 28, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 8, "col": 13, "type": "path", "color": "yellow", "pathIndex": 27, "homeIndex": null, "baseColor": null, "safe": true,  "start": true,  "homeEntrance": false, "center": false },
+  { "row": 8, "col": 14, "type": "path", "color": null,     "pathIndex": 26, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 9, "col": 0,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 1,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 2,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 3,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 4,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 5,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 9, "col": 6,  "type": "path", "color": null,     "pathIndex": 44, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 9, "col": 7,  "type": "home", "color": "green",  "pathIndex": null, "homeIndex": 4, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 9, "col": 8,  "type": "path", "color": null,     "pathIndex": 32, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 9, "col": 9,  "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 10, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 11, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 12, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 13, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 9, "col": 14, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 10, "col": 0,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 1,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 2,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 3,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 4,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 5,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 10, "col": 6,  "type": "path", "color": null, "pathIndex": 43, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 10, "col": 7,  "type": "home", "color": "green", "pathIndex": null, "homeIndex": 3, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 10, "col": 8,  "type": "path", "color": null, "pathIndex": 33, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 10, "col": 9,  "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 10, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 11, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 12, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 13, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 10, "col": 14, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+
+  { "row": 11, "col": 0,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 1,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 2,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 3,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 4,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 5,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 11, "col": 6,  "type": "path", "color": null, "pathIndex": 42, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 11, "col": 7,  "type": "home", "color": "green", "pathIndex": null, "homeIndex": 2, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 11, "col": 8,  "type": "path", "color": null, "pathIndex": 34, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 11, "col": 9,  "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 10, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 11, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 12, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 13, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 11, "col": 14, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+
+  { "row": 12, "col": 0,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 1,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 2,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 3,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 4,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 5,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 12, "col": 6,  "type": "path", "color": null, "pathIndex": 41, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 12, "col": 7,  "type": "home", "color": "green", "pathIndex": null, "homeIndex": 1, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 12, "col": 8,  "type": "path", "color": null, "pathIndex": 35, "homeIndex": null, "baseColor": null, "safe": true, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 12, "col": 9,  "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 10, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 11, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 12, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 13, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 12, "col": 14, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+
+  { "row": 13, "col": 0,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 1,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 2,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 3,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 4,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 5,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 13, "col": 6,  "type": "path", "color": "green", "pathIndex": 40, "homeIndex": null, "baseColor": null, "safe": true, "start": true, "homeEntrance": false, "center": false },
+
+  { "row": 13, "col": 7,  "type": "home", "color": "green", "pathIndex": null, "homeIndex": 0, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 13, "col": 8,  "type": "path", "color": null, "pathIndex": 36, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 13, "col": 9,  "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 10, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 11, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 12, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 13, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 13, "col": 14, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+
+  { "row": 14, "col": 0,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 1,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 2,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 3,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 4,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 5,  "type": "base", "color": "green",  "pathIndex": null, "homeIndex": null, "baseColor": "green",  "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 14, "col": 6,  "type": "path", "color": null, "pathIndex": 39, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 14, "col": 7,  "type": "path", "color": null, "pathIndex": 38, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": true, "center": false },
+
+  { "row": 14, "col": 8,  "type": "path", "color": null, "pathIndex": 37, "homeIndex": null, "baseColor": null, "safe": false, "start": false, "homeEntrance": false, "center": false },
+
+  { "row": 14, "col": 9,  "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 10, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 11, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 12, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 13, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false },
+  { "row": 14, "col": 14, "type": "base", "color": "yellow", "pathIndex": null, "homeIndex": null, "baseColor": "yellow", "safe": false, "start": false, "homeEntrance": false, "center": false }
+  
+]
+}

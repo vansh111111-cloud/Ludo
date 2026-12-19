@@ -1,0 +1,3150 @@
+
+/* ==========================================================
+   LUDO X
+   CLASSIC GAME UI
+   PART 1
+========================================================== */
+
+
+/* ==========================================================
+   ROOT VARIABLES
+========================================================== */
+
+:root{
+
+    --bg:#ece7dd;
+
+    --panel:#ffffff;
+
+    --shadow:
+        0 18px 40px rgba(0,0,0,.15);
+
+    --frame-light:#c8914c;
+    --frame-dark:#8b5a2b;
+
+    --board-size:min(88vw,88vh,820px);
+
+    --header-height:72px;
+
+    --bottom-height:90px;
+
+    --radius:22px;
+
+    --transition:.25s;
+
+    --red:#e53935;
+    --green:#43a047;
+    --blue:#1e88e5;
+    --yellow:#fdd835;
+
+    --grid:#d4d4d4;
+
+}
+
+
+/* ==========================================================
+   RESET
+========================================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html,
+body{
+
+    width:100%;
+    height:100%;
+
+}
+
+
+/* ==========================================================
+   BODY
+========================================================== */
+
+body{
+
+    background:var(--bg);
+
+    font-family:
+    "Poppins",
+    sans-serif;
+
+    overflow:hidden;
+
+    color:#222;
+    padding-bottom:100px;
+
+    margin: 0;
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.25),
+            rgba(0,0,0,.25)
+        ),
+        url("/images/game-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    overflow: hidden;
+}
+
+
+/* ==========================================================
+   PAGE
+========================================================== */
+
+.game-page{
+
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.game-header{
+
+    height:var(--header-height);
+
+    background:#ffffff;
+
+    box-shadow:
+
+        0 4px 12px rgba(0,0,0,.08);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 24px;
+
+    z-index:20;
+
+}
+
+.header-left,
+.header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.header-item{
+
+    font-weight:600;
+
+    font-size:15px;
+
+}
+
+
+/* ==========================================================
+   MAIN AREA
+========================================================== */
+
+.game-main{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+.game-center {
+    flex: 1;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+}
+/* ==========================================================
+   BOARD WRAPPER
+========================================================== */
+
+.board-wrapper {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+/* ==========================================================
+   WOOD FRAME
+========================================================== */
+
+.ludo-frame {
+    width: min(92vw, 92vh);
+    aspect-ratio: 1 / 1;
+
+    padding: 3px;
+
+    background: #111;
+
+    border: 1px solid #111;
+
+    border-radius: 4px;
+
+    box-sizing: border-box;
+
+    box-shadow: none;
+
+    display: flex;
+}
+/* ==========================================================
+   BOARD
+========================================================== */
+
+#ludoBoard {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    background: #fff;
+
+    overflow: hidden;
+
+    border: 1px solid #111;
+
+    border-radius: 0;
+
+    box-sizing: border-box;
+}
+
+.parking-layer{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+
+/* ==========================================================
+   BOTTOM PLAYER BAR
+========================================================== */
+/* Bottom Bar */
+
+
+/* ==========================================================
+   BOTTOM BAR
+========================================================== */
+/* Bottom Bar */
+
+.bottom-bar{
+
+    position:fixed;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    height:88px;
+
+    background:#ffffff;
+
+    border-top:3px solid #ddd;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 20px;
+
+    z-index:999;
+
+    box-shadow:0 -5px 20px rgba(0,0,0,.15);
+
+}
+
+/* Player */
+
+.player-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.player-details{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.player-label{
+
+    font-size:11px;
+
+    font-weight:700;
+
+    color:#777;
+
+}
+
+.player-details span:last-child{
+
+    font-size:18px;
+
+    font-weight:700;
+
+}
+
+/* Colour */
+
+.player-color{
+
+    width:22px;
+
+    height:22px;
+
+    border-radius:50%;
+
+    border:3px solid #fff;
+
+    box-shadow:0 0 6px rgba(0,0,0,.25);
+
+}
+
+.player-color.red{
+    background:#e53935;
+}
+
+.player-color.green{
+    background:#43a047;
+}
+
+/* Dice */
+
+.dice-panel{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:5px;
+
+}
+
+.dice-button{
+
+    width:62px;
+
+    height:62px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:#fff;
+
+    font-size:34px;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 8px 18px rgba(0,0,0,.18);
+
+}
+
+.dice-button:hover{
+
+    transform:scale(1.08);
+
+}
+
+.dice-value{
+
+    font-size:13px;
+
+    font-weight:700;
+
+}
+.bottom-bar{
+
+    height:var(--bottom-height);
+
+    background:#0c4aa8;
+
+    border-top:4px solid #ffd54f;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:28px;
+
+    padding:0 18px;
+
+    color:#fff;
+
+    box-shadow:
+
+        0 -6px 20px rgba(0,0,0,.20);
+
+}
+
+
+/* ==========================================================
+   PLAYER STRIPS
+========================================================== */
+
+.player-strip{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-weight:700;
+
+    font-size:24px;
+
+}
+
+
+/* ==========================================================
+   DICE PANEL
+========================================================== */
+
+.dice-panel{
+
+    width:90px;
+
+    height:70px;
+
+    background:#ffe0e0;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:
+
+        inset 0 2px 4px rgba(255,255,255,.6),
+
+        0 8px 18px rgba(0,0,0,.18);
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width:900px){
+
+    :root{
+
+        --header-height:64px;
+
+        --bottom-height:82px;
+
+        --board-size:min(96vw,70vh);
+
+    }
+
+    .game-header{
+
+        padding:0 14px;
+
+    }
+
+    .header-item{
+
+        font-size:13px;
+
+    }
+
+    .player-strip{
+
+        font-size:18px;
+
+    }
+
+    .dice-panel{
+
+        width:74px;
+
+        height:62px;
+
+    }
+
+}
+/* ==========================================================
+   PART 2
+   BOARD GRID
+========================================================== */
+
+
+/* ==========================================================
+   BOARD GRID
+========================================================== */
+
+.ludo-board{
+
+    width:100%;
+    height:100%;
+
+    display:grid;
+
+    grid-template-columns:repeat(15,1fr);
+
+    grid-template-rows:repeat(15,1fr);
+
+}
+
+
+/* ==========================================================
+   BOARD CELL
+========================================================== */
+
+.board-cell{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#ffffff;
+
+    border:1px solid #cfcfcf;
+
+    overflow:hidden;
+
+    transition:
+        background .18s,
+        transform .18s;
+
+}
+
+
+/* ==========================================================
+   HOVER
+========================================================== */
+
+.board-cell:hover{
+
+    filter:brightness(.97);
+
+    z-index:2;
+
+}
+
+
+/* ==========================================================
+   BASE COLORS
+========================================================== */
+
+.board-cell.base.red{
+
+    background:var(--red);
+
+}
+
+.board-cell.base.green{
+
+    background:var(--green);
+
+}
+
+.board-cell.base.blue{
+
+    background:var(--blue);
+
+}
+
+.board-cell.base.yellow{
+
+    background:var(--yellow);
+
+}
+
+
+/* ==========================================================
+   PATH CELLS
+========================================================== */
+
+.board-cell.path{
+
+    background:#ffffff;
+
+}
+
+
+/* ==========================================================
+   HOME PATH
+========================================================== */
+
+.board-cell.home.red{
+
+    background:#ef5350;
+
+}
+
+.board-cell.home.green{
+
+    background:#4caf50;
+
+}
+
+.board-cell.home.blue{
+
+    background:#42a5f5;
+
+}
+
+.board-cell.home.yellow{
+
+    background:#ffd54f;
+
+}
+
+
+/* ==========================================================
+   CENTER
+========================================================== */
+
+.board-cell.center{
+
+    background:
+        linear-gradient(
+            45deg,
+            #e53935 0%,
+            #e53935 25%,
+
+            #1e88e5 25%,
+            #1e88e5 50%,
+
+            #43a047 50%,
+            #43a047 75%,
+
+            #fdd835 75%,
+            #fdd835 100%
+        );
+
+}
+
+
+/* ==========================================================
+   SAFE CELL
+========================================================== */
+
+.board-cell.safe::before{
+
+    content:"★";
+
+    font-size:18px;
+
+    color:#888;
+
+}
+
+
+/* ==========================================================
+   START CELL
+========================================================== */
+
+.board-cell.start{
+
+    position:relative;
+
+}
+
+.board-cell.start::after{
+
+    content:"START";
+
+    position:absolute;
+
+    font-size:8px;
+
+    font-weight:700;
+
+    color:#111;
+
+    letter-spacing:.5px;
+
+}
+
+
+/* ==========================================================
+   HOME ENTRANCE
+========================================================== */
+
+.board-cell.home-entrance{
+
+    box-shadow:
+
+        inset 0 0 0 2px rgba(0,0,0,.20);
+
+}
+
+
+/* ==========================================================
+   BLACK GRID EFFECT
+========================================================== */
+
+.board-cell{
+
+    border-color:#bdbdbd;
+
+}
+
+.board-cell:nth-child(odd){
+
+    box-shadow:
+
+        inset 0 0 1px rgba(0,0,0,.08);
+
+}
+
+
+/* ==========================================================
+   BASE SHINE
+========================================================== */
+
+.board-cell.base{
+
+    
+       border:none;
+}
+
+
+/* ==========================================================
+   HOME SHINE
+========================================================== */
+
+.board-cell.home{
+
+    box-shadow:
+
+        inset 0 2px 2px rgba(255,255,255,.22),
+
+        inset 0 -2px 3px rgba(0,0,0,.18);
+
+}
+
+
+/* ==========================================================
+   PATH SHINE
+========================================================== */
+/* ==========================================================
+   BASE PARKING AREA (WHITE 4×4)
+========================================================== */
+
+.board-cell.base.parking{
+    background:#ffffff !important;
+}
+
+/* Remove all small parking circles */
+
+.board-cell.parking::before,
+.board-cell.parking::after{
+    display:none !important;
+    content:none !important;
+}
+
+/* ==========================================================
+   BIG TOKEN PARKING CIRCLES
+========================================================== */
+.ludo-board{
+    position:relative;
+}
+
+.parking-layer{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+    z-index:100;
+
+    pointer-events:none;
+
+}
+.board-cell.parking-circle{
+    position:relative;
+    overflow:visible;
+}
+
+.parking-slot{
+
+    position:absolute;
+
+    background: transparent !important;
+    
+   width:8%;
+aspect-ratio:1;
+    border-radius:40%;
+    border:3px solid #ffffff;
+z-index:40;
+    box-shadow:
+        0 2px 5px rgba(0,0,0,.20);
+
+    transform:translate(-45%,-45%);
+display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.parking-slot > .token{
+
+    position:absolute;
+
+    width:90%;
+    height:90%;
+
+    z-index:9999;
+
+    pointer-events:auto;
+
+}
+
+.parking-slot.red{
+
+    background:#e53935;
+
+}
+
+.parking-slot.red{
+    background:#e53935;
+}
+
+.parking-slot.green{
+    background:#43a047;
+}
+
+.parking-slot.blue{
+    background:#1e88e5;
+}
+
+.parking-slot.yellow{
+    background:#fdd835;
+}
+
+
+.board-cell.path{
+
+    background:
+
+        linear-gradient(
+
+            180deg,
+
+            #ffffff,
+
+            #f6f6f6
+
+        );
+
+}
+
+
+/* ==========================================================
+   CENTER SHADOW
+========================================================== */
+
+.board-cell.center{
+
+    
+     border:none
+}
+
+
+/* ==========================================================
+   SAFE GLOW
+========================================================== */
+
+.board-cell.safe{
+
+    background:#fffdf7;
+
+}
+
+
+/* ==========================================================
+   START GLOW
+========================================================== */
+
+.board-cell.start{
+
+    animation:
+
+        startGlow
+
+        2s infinite;
+
+}
+
+@keyframes startGlow{
+
+0%{
+
+    filter:brightness(1);
+
+}
+
+50%{
+
+    filter:brightness(1.15);
+
+}
+
+100%{
+
+    filter:brightness(1);
+
+}
+
+}
+/* ==========================================================
+   PART 3
+   LUDO KING BOARD DETAILS
+========================================================== */
+
+
+/* ==========================================================
+   WHITE TOKEN PARKING CIRCLES
+========================================================== */
+
+.board-cell.base{
+
+    position:relative;
+
+}
+/*
+.board-cell.base::before{
+
+    content:"";
+
+    width:72%;
+
+    height:72%;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    border:3px solid rgba(0,0,0,.18);
+
+    box-shadow:
+
+        inset 0 3px 5px rgba(255,255,255,.85),
+
+        inset 0 -3px 6px rgba(0,0,0,.12),
+
+        0 2px 6px rgba(0,0,0,.18);
+
+}
+*/
+
+/* ==========================================================
+   SAFE CELL STAR
+========================================================== */
+
+.board-cell.safe::before{
+
+    content:"★";
+
+    font-size:20px;
+
+    color:#9e9e9e;
+
+    text-shadow:
+
+        0 1px 1px #fff;
+
+}
+
+
+/* ==========================================================
+   REMOVE START TEXT
+========================================================== */
+
+.board-cell.start::after{
+
+    content:"";
+
+}
+
+
+/* ==========================================================
+   START ARROWS
+========================================================== */
+
+.board-cell.start.red{
+
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50'%3E%3Cpolygon points='10,25 40,10 40,40' fill='white'/%3E%3C/svg%3E");
+
+    background-repeat:no-repeat;
+
+    background-position:center;
+
+    background-size:60%;
+
+}
+
+.board-cell.start.green{
+
+    background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50'%3E%3Cpolygon points='25,40 10,10 40,10' fill='white'/%3E%3C/svg%3E\");
+
+    background-repeat:no-repeat;
+
+    background-position:center;
+
+    background-size:60%;
+
+}
+
+.board-cell.start.blue{
+
+    background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50'%3E%3Cpolygon points='40,25 10,10 10,40' fill='white'/%3E%3C/svg%3E\");
+
+    background-repeat:no-repeat;
+
+    background-position:center;
+
+    background-size:60%;
+
+}
+
+.board-cell.start.yellow{
+
+    background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50'%3E%3Cpolygon points='25,10 10,40 40,40' fill='white'/%3E%3C/svg%3E\");
+
+    background-repeat:no-repeat;
+
+    background-position:center;
+
+    background-size:60%;
+
+}
+
+
+/* ==========================================================
+   BETTER GRID
+========================================================== */
+
+.board-cell{
+
+    border:1px solid #b7b7b7;
+
+}
+
+.board-cell::after{
+
+    pointer-events:none;
+
+}
+
+
+/* ==========================================================
+   BASE COLORS
+========================================================== */
+
+.board-cell.base.red{
+
+    background:linear-gradient(#f44336,#d32f2f);
+
+}
+
+.board-cell.base.green{
+
+    background:linear-gradient(#4caf50,#2e7d32);
+
+}
+
+.board-cell.base.blue{
+
+    background:linear-gradient(#42a5f5,#1565c0);
+
+}
+
+.board-cell.base.yellow{
+
+    background:linear-gradient(#ffee58,#fbc02d);
+
+}
+
+
+/* ==========================================================
+   HOME PATH SHINE
+========================================================== */
+
+.board-cell.home{
+
+    box-shadow:
+
+        inset 0 2px 3px rgba(255,255,255,.35),
+
+        inset 0 -2px 3px rgba(0,0,0,.18);
+
+}
+
+
+/* ==========================================================
+   CENTER TRIANGLE LOOK
+========================================================== */
+
+.board-cell.center{
+
+    background:
+
+    conic-gradient(
+
+        from 45deg,
+
+        #e53935 0deg 90deg,
+
+        #1e88e5 90deg 180deg,
+
+        #43a047 180deg 270deg,
+
+        #fdd835 270deg 360deg
+
+    );
+
+}
+
+
+/* ==========================================================
+   CELL PRESS EFFECT
+========================================================== */
+
+.board-cell:active{
+
+    transform:scale(.96);
+
+}
+
+
+/* ==========================================================
+   BOARD SHADOW
+========================================================== */
+
+.ludo-board{
+
+    box-shadow:
+
+        inset 0 0 15px rgba(0,0,0,.08);
+
+}
+
+
+/* ==========================================================
+   SAFE CELL GLOW
+========================================================== */
+
+.board-cell.safe{
+
+    animation:safePulse 3s infinite;
+
+}
+
+@keyframes safePulse{
+
+0%{
+
+    filter:brightness(1);
+
+}
+
+50%{
+
+    filter:brightness(1.08);
+
+}
+
+100%{
+
+    filter:brightness(1);
+
+}
+
+}
+
+
+
+/* ==========================================================
+   PART 4
+   TOKENS + DICE + ANIMATIONS
+========================================================== */
+
+
+/* ==========================================================
+   TOKEN
+========================================================== */
+
+.token{
+
+    width:90%;
+    height:90%;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    cursor:pointer;
+
+    z-index:50;
+
+    transition:
+        transform .25s,
+        box-shadow .25s;
+
+    box-shadow:
+        0 4px 10px rgba(0,0,0,.35);
+
+}
+
+
+/* ==========================================================
+   TOKEN COLORS
+========================================================== */
+
+.token-red{
+
+    background:linear-gradient(#ff6b6b,#d50000);
+
+}
+
+.token-green{
+
+    background:linear-gradient(#69f0ae,#00c853);
+
+}
+
+.token-blue{
+
+    background:linear-gradient(#82b1ff,#2962ff);
+
+}
+
+.token-yellow{
+
+    background:linear-gradient(#fff176,#f9a825);
+
+}
+
+
+/* ==========================================================
+   TOKEN TOP DOT
+========================================================== */
+
+.token::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:40%;
+    height:40%;
+
+    border-radius:50%;
+
+    left:30%;
+    top:18%;
+
+    background:rgba(255,255,255,.85);
+
+}
+
+
+/* ==========================================================
+   TOKEN SHADOW
+========================================================== */
+
+.token::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:70%;
+    height:20%;
+
+    left:15%;
+    bottom:-10%;
+
+    border-radius:50%;
+
+    background:rgba(0,0,0,.22);
+
+    filter:blur(3px);
+
+}
+
+
+/* ==========================================================
+   TOKEN HOVER
+========================================================== */
+
+.token:hover{
+
+    transform:
+
+        translateY(-3px)
+
+        scale(1.08);
+
+}
+
+
+/* ==========================================================
+   MOVABLE TOKEN
+========================================================== */
+
+.token.movable{
+
+    animation:
+
+        movableBounce
+
+        .8s infinite;
+
+}
+
+@keyframes movableBounce{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ==========================================================
+   SELECTED TOKEN
+========================================================== */
+
+.token.selected{
+
+    box-shadow:
+
+        0 0 18px #ffffff,
+
+        0 0 30px gold;
+
+}
+
+
+/* ==========================================================
+   TOKEN MOVE
+========================================================== */
+
+.token-moving{
+
+    transition:
+
+        left .35s linear,
+
+        top .35s linear;
+
+}
+
+
+/* ==========================================================
+   DICE BAR
+========================================================== */
+
+.dice-bar{
+
+    position:fixed;
+
+    left:50%;
+
+    bottom:15px;
+
+    transform:translateX(-50%);
+
+    width:min(700px,95vw);
+
+    height:80px;
+
+    border-radius:24px;
+
+    background:#ffffff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 25px;
+
+    box-shadow:
+
+        0 10px 30px rgba(0,0,0,.22);
+
+    z-index:999;
+
+}
+
+
+/* ==========================================================
+   PLAYER NAME
+========================================================== */
+
+.current-player{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:20px;
+
+    font-weight:700;
+
+}
+
+
+/* ==========================================================
+   PLAYER COLOR DOT
+========================================================== */
+
+.current-player .color{
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+}
+
+
+/* ==========================================================
+   DICE
+========================================================== */
+.admin-dice{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:6px;
+
+    margin-bottom:8px;
+
+}
+
+.admin-dice button{
+
+    width:34px;
+
+    height:34px;
+
+    border-radius:50%;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+.dice{
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:18px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:38px;
+
+    box-shadow:
+
+        0 5px 18px rgba(0,0,0,.25);
+
+}
+
+
+/* ==========================================================
+   DICE ROLL
+========================================================== */
+.dice-panel{
+
+    background: transparent !important;
+
+    width: auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+     
+   perspective:1000px;
+
+    
+}
+/* ==========================================
+   Dice Button
+========================================== */
+.dice-button{
+    outline: none;
+    border: none;
+}
+
+.dice-button:focus{
+    outline: none;
+}
+
+.dice-button:focus-visible{
+    outline: none;
+    box-shadow: none;
+}
+.dice-button{
+
+    width:80px;
+    height:80px;
+
+    background:none;
+    border:none;
+
+    cursor:pointer;
+
+    perspective:800px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+/* ==========================================
+   Dice Cube
+========================================== */
+
+.dice-cube{
+
+    width:64px;
+    height:64px;
+
+    position:relative;
+
+    transform-style:preserve-3d;
+
+   transition: transform .8s cubic-bezier(.18,.89,.32,1.28);
+
+   transform-style: preserve-3d;
+
+    transform-origin: center center;
+
+    will-change: transform;
+
+    perspective:1000px;
+
+   transition:
+        transform 1.2s cubic-bezier(.17,.67,.24,1.35),
+        scale .25s;
+}
+
+
+/* ==========================================
+   Dice Faces
+========================================== */
+
+.face{
+
+    position:absolute;
+
+    width:64px;
+    height:64px;
+
+    background:#ffffff;
+
+    border:2px solid #d9d9d9;
+
+    border-radius:12px;
+
+    box-sizing:border-box;
+
+    box-shadow:
+        inset 0 2px 2px rgba(255,255,255,.9),
+        inset 0 -5px 10px rgba(0,0,0,.12),
+        0 8px 18px rgba(0,0,0,.30);
+
+}
+
+
+/* ==========================================
+   3D Positions
+========================================== */
+
+.front{
+    transform:rotateY(0deg) translateZ(32px);
+}
+
+.back{
+    transform:rotateY(180deg) translateZ(32px);
+}
+
+.right{
+    transform:rotateY(90deg) translateZ(32px);
+}
+
+.left{
+    transform:rotateY(-90deg) translateZ(32px);
+}
+
+.top{
+    transform:rotateX(90deg) translateZ(32px);
+}
+
+.bottom{
+    transform:rotateX(-90deg) translateZ(32px);
+}
+
+
+/* ==========================================
+   Rolling Animation
+========================================== */
+
+.dice-cube.rolling{
+
+    animation:diceRolling .6s linear infinite;
+
+}
+
+@keyframes diceRolling{
+
+    from{
+
+        transform:
+            rotateX(0deg)
+            rotateY(0deg)
+            rotateZ(0deg);
+
+    }
+
+    to{
+
+        transform:
+            rotateX(720deg)
+            rotateY(720deg)
+            rotateZ(360deg);
+
+    }
+
+}
+/* ===========================
+   Dice Dots
+=========================== */
+
+.pip{
+
+    position:absolute;
+
+    width:10px;
+    height:10px;
+
+    background:#111;
+
+    border-radius:50%;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.3),
+        0 1px 2px rgba(0,0,0,.4);
+
+}
+
+.tl{ top:10px; left:10px; }
+
+.tr{ top:10px; right:10px; }
+
+.bl{ bottom:10px; left:10px; }
+
+.br{ bottom:10px; right:10px; }
+
+.ml{
+
+    top:50%;
+    left:10px;
+    transform:translateY(-50%);
+
+}
+
+.mr{
+
+    top:50%;
+    right:10px;
+    transform:translateY(-50%);
+
+}
+
+.center{
+
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+
+}
+/* ==========================================================
+   CURRENT PLAYER GLOW
+========================================================== */
+
+.active-player{
+
+    animation:
+
+        playerGlow
+
+        1.4s infinite;
+
+}
+
+@keyframes playerGlow{
+
+0%{
+
+filter:brightness(1);
+
+}
+
+50%{
+
+filter:brightness(1.18);
+
+}
+
+100%{
+
+filter:brightness(1);
+
+}
+
+}
+
+
+/* ==========================================================
+   TOKEN CAPTURE
+========================================================== */
+
+.capture{
+
+    animation:
+
+        captureBoom
+
+        .45s;
+
+}
+
+@keyframes captureBoom{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.45);
+
+}
+
+100%{
+
+transform:scale(0);
+
+}
+
+}
+
+
+/* ==========================================================
+   WINNER
+========================================================== */
+
+.winner-token{
+
+    animation:
+
+        winnerJump
+
+        .7s infinite;
+
+}
+
+@keyframes winnerJump{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-14px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================================
+   PART 5
+   PREMIUM GAME UI
+========================================================== */
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.game-header{
+
+    width:100%;
+
+    height:72px;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:9999;
+
+    background:linear-gradient(
+        90deg,
+        #f6f1e7,
+        #ffffff
+    );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 20px;
+
+    box-shadow:
+
+        0 4px 18px rgba(0,0,0,.15);
+
+}
+
+
+/* ==========================================================
+   HEADER LEFT
+========================================================== */
+
+.header-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+
+/* ==========================================================
+   GAME LOGO
+========================================================== */
+
+.game-logo{
+
+    font-size:28px;
+
+    font-weight:800;
+
+    color:#222;
+
+    letter-spacing:1px;
+
+}
+
+
+/* ==========================================================
+   COINS
+========================================================== */
+
+.coin-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    background:#ffffff;
+
+    padding:8px 18px;
+
+    border-radius:999px;
+
+    box-shadow:
+
+        0 4px 12px rgba(0,0,0,.15);
+
+    font-weight:700;
+
+}
+
+
+/* ==========================================================
+   HEADER RIGHT
+========================================================== */
+
+.header-right{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+
+/* ==========================================================
+   HEADER BUTTONS
+========================================================== */
+
+.header-btn{
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    transition:.25s;
+
+    box-shadow:
+
+        0 5px 14px rgba(0,0,0,.16);
+
+}
+
+.header-btn:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+/* ==========================================================
+   PLAYER INFO CARD
+========================================================== */
+
+.player-card{
+
+    position:absolute;
+
+    width:240px;
+
+    height:90px;
+
+    border-radius:24px;
+
+    background:white;
+
+    box-shadow:
+
+        0 8px 25px rgba(0,0,0,.16);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:14px;
+
+}
+
+
+/* ==========================================================
+   AVATAR
+========================================================== */
+
+.player-avatar{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:#e0e0e0;
+
+    overflow:hidden;
+
+}
+
+
+/* ==========================================================
+   PLAYER NAME
+========================================================== */
+
+.player-name{
+
+    font-size:18px;
+
+    font-weight:700;
+
+}
+
+
+/* ==========================================================
+   PLAYER MONEY
+========================================================== */
+
+.player-balance{
+
+    font-size:14px;
+
+    color:#666;
+
+}
+
+
+/* ==========================================================
+   TURN INDICATOR
+========================================================== */
+
+.turn-indicator{
+
+    width:34px;
+
+    height:34px;
+
+    border-radius:50%;
+
+    background:#43a047;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:18px;
+
+    animation:
+
+        turnPulse
+
+        1s infinite;
+
+}
+
+
+@keyframes turnPulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.25);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+
+/* ==========================================================
+   ACTIVE PLAYER
+========================================================== */
+
+.player-card.active{
+
+    border:4px solid #43a047;
+
+}
+
+
+/* ==========================================================
+   PLAYER COLOR STRIP
+========================================================== */
+
+.player-card.red{
+
+    border-left:8px solid #e53935;
+
+}
+
+.player-card.green{
+
+    border-left:8px solid #43a047;
+
+}
+
+.player-card.blue{
+
+    border-left:8px solid #1e88e5;
+
+}
+
+.player-card.yellow{
+
+    border-left:8px solid #fdd835;
+
+}
+
+
+/* ==========================================================
+   SETTINGS POPUP BUTTONS
+========================================================== */
+
+.menu-button{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:26px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    box-shadow:
+
+        0 6px 18px rgba(0,0,0,.18);
+
+}
+
+.menu-button:hover{
+
+    transform:rotate(20deg);
+
+}
+
+
+/* ==========================================================
+   PROFILE IMAGE BORDER
+========================================================== */
+
+.player-avatar{
+
+    border:4px solid #ffffff;
+
+    box-shadow:
+
+        0 4px 12px rgba(0,0,0,.18);
+
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media(max-width:900px){
+
+.game-header{
+
+height:60px;
+
+padding:0 10px;
+
+}
+
+.game-logo{
+
+font-size:22px;
+
+}
+
+.coin-box{
+
+padding:6px 14px;
+
+font-size:14px;
+
+}
+
+.header-btn{
+
+width:42px;
+
+height:42px;
+
+font-size:18px;
+
+}
+
+.player-card{
+
+display:none;
+
+}
+
+}
+/* ==========================================================
+   PART 6
+   LUDO KING BOARD POLISH
+========================================================== */
+
+
+/* ==========================================================
+   SHARP BLACK GRID
+========================================================== */
+
+.ludo-board{
+
+    border:4px solid #111;
+
+}
+
+.board-cell{
+
+    border:1px solid #222;
+
+}
+
+
+/* ==========================================================
+   PATH COLORS
+========================================================== */
+
+.board-cell.path.red{
+
+    background:#ef5350;
+
+}
+
+.board-cell.path.green{
+
+    background:#43a047;
+
+}
+
+.board-cell.path.blue{
+
+    background:#1e88e5;
+
+}
+
+.board-cell.path.yellow{
+
+    background:#fdd835;
+
+}
+
+.board-cell.path{
+
+    transition:
+        background .25s,
+        transform .2s;
+
+}
+
+
+/* ==========================================================
+   HOME PATH
+========================================================== */
+
+.board-cell.home.red{
+
+    background:#ef5350;
+
+}
+
+.board-cell.home.green{
+
+    background:#43a047;
+
+}
+
+.board-cell.home.blue{
+
+    background:#1e88e5;
+
+}
+
+.board-cell.home.yellow{
+
+    background:#fdd835;
+
+}
+
+
+/* ==========================================================
+   HOME ENTRANCE
+========================================================== */
+
+.board-cell.home-entrance{
+
+    box-shadow:
+
+        inset 0 0 0 3px #ffffff,
+
+        inset 0 0 0 5px rgba(0,0,0,.18);
+
+}
+
+
+/* ==========================================================
+   SAFE STAR
+========================================================== */
+
+.board-cell.safe{
+
+    position:relative;
+
+}
+
+.board-cell.safe::after{
+
+    content:"★";
+
+    position:absolute;
+
+    font-size:18px;
+
+    color:#ffffff;
+
+    text-shadow:
+
+        0 0 4px rgba(0,0,0,.35);
+
+}
+
+
+/* ==========================================================
+   START CELLS
+========================================================== */
+
+.board-cell.start{
+
+    box-shadow:
+
+        inset 0 0 0 3px rgba(255,255,255,.5);
+
+}
+
+
+/* ==========================================================
+   CENTER TRIANGLE
+========================================================== */
+
+.board-cell.center{
+
+    background:
+
+    conic-gradient(
+
+        #e53935 0deg 90deg,
+
+        #43a047 90deg 180deg,
+
+        #1e88e5 180deg 270deg,
+
+        #fdd835 270deg 360deg
+
+    );
+
+}
+
+
+/* ==========================================================
+   BASE
+========================================================== */
+
+.board-cell.base{
+
+    position:relative;
+
+}
+
+
+/* ==========================================================
+   TOKEN PARKING CIRCLE
+   (Use only on cells having parking:true)
+========================================================== */
+
+.board-cell.parking::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:70%;
+
+    height:70%;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    border:3px solid rgba(0,0,0,.18);
+
+    box-shadow:
+
+        inset 0 3px 5px rgba(255,255,255,.85),
+
+        inset 0 -3px 6px rgba(0,0,0,.15);
+
+}
+
+
+/* ==========================================================
+   BASE COLORS
+========================================================== */
+
+.board-cell.base.red{
+
+    background:#e53935;
+
+}
+
+.board-cell.base.green{
+
+    background:#43a047;
+
+}
+
+.board-cell.base.blue{
+
+    background:#1e88e5;
+
+}
+
+.board-cell.base.yellow{
+
+    background:#fdd835;
+
+}
+
+
+/* ==========================================================
+   CELL HOVER
+========================================================== */
+
+.board-cell:hover{
+
+    filter:brightness(1.08);
+
+}
+
+
+/* ==========================================================
+   CELL PRESS
+========================================================== */
+
+.board-cell:active{
+
+    transform:scale(.96);
+
+}
+
+
+/* ==========================================================
+   BOARD INNER SHADOW
+========================================================== */
+
+.ludo-board{
+
+    box-shadow:
+
+        inset 0 0 18px rgba(0,0,0,.12);
+
+}
+
+
+/* ==========================================================
+   PATH GLOW
+========================================================== */
+
+.board-cell.path:hover{
+
+    box-shadow:
+
+        inset 0 0 8px rgba(255,255,255,.7);
+
+}
+
+
+/* ==========================================================
+   SAFE PULSE
+========================================================== */
+
+.board-cell.safe{
+
+    animation:
+
+        safeGlow
+
+        2.5s infinite;
+
+}
+
+@keyframes safeGlow{
+
+0%{
+
+filter:brightness(1);
+
+}
+
+50%{
+
+filter:brightness(1.15);
+
+}
+
+100%{
+
+filter:brightness(1);
+
+}
+
+}
+
+
+/* ==========================================================
+   BOARD APPEAR
+========================================================== */
+
+.ludo-board{
+
+    animation:
+
+        boardAppear
+
+        .6s ease;
+
+}
+
+@keyframes boardAppear{
+
+0%{
+
+opacity:0;
+
+transform:scale(.95);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+/* ==========================================================
+   PART 7
+   PREMIUM ANIMATIONS & EFFECTS
+========================================================== */
+
+
+/* ==========================================================
+   TOKEN SPAWN
+========================================================== */
+
+.token{
+
+    animation:
+
+        tokenSpawn .35s ease;
+
+}
+
+@keyframes tokenSpawn{
+
+0%{
+
+opacity:0;
+
+transform:scale(.2);
+
+}
+
+70%{
+
+transform:scale(1.18);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+
+/* ==========================================================
+   TOKEN FLOAT
+========================================================== */
+
+.token.movable{
+
+    animation:
+
+        tokenFloat .8s infinite ease-in-out;
+
+}
+
+@keyframes tokenFloat{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-7px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ==========================================================
+   TOKEN SELECT
+========================================================== */
+
+.token.selected{
+
+    animation:
+
+        tokenSelected .5s infinite alternate;
+
+}
+
+@keyframes tokenSelected{
+
+from{
+
+transform:scale(1);
+
+}
+
+to{
+
+transform:scale(1.18);
+
+}
+
+}
+
+
+/* ==========================================================
+   SIX ROLLED
+========================================================== */
+
+.token.unlock{
+
+    animation:
+
+        unlockBounce .8s;
+
+}
+
+@keyframes unlockBounce{
+
+0%{
+
+transform:scale(1);
+
+}
+
+20%{
+
+transform:scale(1.4);
+
+}
+
+40%{
+
+transform:scale(.9);
+
+}
+
+60%{
+
+transform:scale(1.2);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+
+/* ==========================================================
+   TOKEN MOVE
+========================================================== */
+
+.token-moving{
+
+    transition:
+
+        left .35s linear,
+
+        top .35s linear;
+
+}
+
+
+/* ==========================================================
+   TOKEN CAPTURE
+========================================================== */
+
+.token.capture{
+
+    animation:
+
+        captureEffect .45s forwards;
+
+}
+
+@keyframes captureEffect{
+
+0%{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.6);
+
+}
+
+100%{
+
+opacity:0;
+
+transform:scale(.2);
+
+}
+
+}
+
+
+/* ==========================================================
+   WINNER TOKEN
+========================================================== */
+
+.winner-token{
+
+    animation:
+
+        winnerDance .6s infinite;
+
+}
+
+@keyframes winnerDance{
+
+0%{
+
+transform:rotate(-8deg);
+
+}
+
+50%{
+
+transform:rotate(8deg);
+
+}
+
+100%{
+
+transform:rotate(-8deg);
+
+}
+
+}
+
+
+/* ==========================================================
+   DICE ROLL
+========================================================== */
+
+.dice.rolling{
+
+    animation:
+
+        diceRolling .7s linear;
+
+}
+
+@keyframes diceRolling{
+
+0%{
+
+transform:rotate(0deg) scale(1);
+
+}
+
+25%{
+
+transform:rotate(120deg) scale(1.2);
+
+}
+
+50%{
+
+transform:rotate(240deg) scale(.9);
+
+}
+
+75%{
+
+transform:rotate(360deg) scale(1.15);
+
+}
+
+100%{
+
+transform:rotate(480deg) scale(1);
+
+}
+
+}
+
+
+/* ==========================================================
+   DICE RESULT
+========================================================== */
+
+.dice.result{
+
+    animation:
+
+        diceResult .4s;
+
+}
+
+@keyframes diceResult{
+
+0%{
+
+transform:scale(.7);
+
+}
+
+60%{
+
+transform:scale(1.25);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+
+/* ==========================================================
+   TURN CHANGE
+========================================================== */
+
+.active-player{
+
+    animation:
+
+        activeGlow 1s infinite;
+
+}
+
+@keyframes activeGlow{
+
+0%{
+
+box-shadow:0 0 0 rgba(255,255,255,0);
+
+}
+
+50%{
+
+box-shadow:0 0 25px rgba(255,255,255,.8);
+
+}
+
+100%{
+
+box-shadow:0 0 0 rgba(255,255,255,0);
+
+}
+
+}
+
+
+/* ==========================================================
+   BUTTON PRESS
+========================================================== */
+
+button:active{
+
+transform:scale(.94);
+
+}
+
+
+/* ==========================================================
+   PANEL APPEAR
+========================================================== */
+
+.left-panel,
+.right-panel{
+
+animation:
+
+panelSlide .5s ease;
+
+}
+
+@keyframes panelSlide{
+
+0%{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ==========================================================
+   HEADER APPEAR
+========================================================== */
+
+.game-header{
+
+animation:
+
+headerDown .4s ease;
+
+}
+
+@keyframes headerDown{
+
+0%{
+
+transform:translateY(-100%);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ==========================================================
+   BOARD GLOW
+========================================================== */
+
+.ludo-frame:hover{
+
+box-shadow:
+
+0 0 30px rgba(255,215,0,.25);
+
+}
+
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#b8860b;
+
+border-radius:20px;
+
+}
+
+
+/* ==========================================================
+   SMOOTH UI
+========================================================== */
+
+*{
+
+scroll-behavior:smooth;
+
+user-select:none;
+
+}
